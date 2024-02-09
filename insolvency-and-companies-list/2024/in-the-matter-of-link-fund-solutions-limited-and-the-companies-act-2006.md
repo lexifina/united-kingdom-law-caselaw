@@ -1,0 +1,23 @@
+---
+court: "Insolvency and Companies List"
+date: 2024-02-09
+number: "In the matter of Link Fund Solutions Limited and The Companies Act 2006"
+url: "https://www.judiciary.uk/judgments/in-the-matter-of-link-fund-solutions-limited-and-the-companies-act-2006/"
+source: "Courts and Tribunals Judiciary (judiciary.uk), Open Government Licence v3.0"
+title: "In the matter of Link Fund Solutions Limited and The Companies Act 2006"
+kind: "Judgment"
+pdf: "https://www.judiciary.uk/wp-content/uploads/2024/02/240207_Link_Fund_Press_Summary.pdf"
+published: "2024-02-09"
+---
+
+# In the matter of Link Fund Solutions Limited and The Companies Act 2006
+
+Judgment summary: Re Link Fund Solu�ons Limited
+NOTE: This summary is provided to help in understanding the Court’s decision. It does not form part of the reasons for the decision. The full judgment of the Court is the only authorita�ve document. Judgments are public documents and are available at: htps://www.judiciary.uk and htps://www.na�onalarchives.gov.uk
+Link Fund Solu�ons (“LFSL”) is regulated by the Financial Conduct Authority (the “FCA”). It acted as Authorised Corporate Director of the LF Equity Income Fund, formerly known as the LF Woodford Equity Income Fund (the “Fund”). Following a deteriora�on in the Fund’s liquidity posi�on, LFSL suspended redemp�ons of holdings in the Fund on 3 June 2019. That resulted in investors who held units when the Fund was suspended (“Suspension Date Investors”) making claims (“Li�ga�on Claims”) against LFSL. The FCA also performed an inves�ga�on and reached the preliminary conclusion that LFSL should pay compensa�on of approximately £298 million (the “FCA Total Amount”) to Suspension Date Investors. LFSL does not accept the FCA’s preliminary conclusions and nor does it accept liability in respect of the Li�ga�on Claims.
+To setle all claims, and poten�al claims in connec�on with the Fund, LFSL proposed a scheme of arrangement (the “Scheme”) under Part 26 of the Companies Act 2006 with “Scheme Creditors” who are broadly the same people as Suspension Date Investors. Under the Scheme all claims against LFSL in rela�on to the Fund would be setled and released in return for payment. The amount of the payment available depends on the amount of other possible liabili�es of LFSL. The maximum amount payable in aggregate to Scheme Creditors under the Scheme is £230 million (approximately 77% of the FCA Total Amount). The minimum amount payable is £183.5 million (approximately 61% of the FCA Total Amount).
+As previously ordered by the court, there was a mee�ng of Scheme Creditors on 13 December 2023 (the “Court Mee�ng”) to decide whether to approve the Scheme. At the Court Mee�ng, the Scheme was approved by a majority that was signiﬁcantly greater than the minimum necessary. The FCA has also conﬁrmed that it supports the Scheme.
+In the judgment released today (the “Judgment”), the court decides that it will allow the Scheme to take eﬀect. The Scheme will therefore become binding on all Scheme Creditors, including those who voted against it or who did not vote. The FCA will separately setle the outcome of their inves�ga�on into LFSL.
+A number of interested par�es argued that, despite the vote at the Court Mee�ng, the Scheme should not be approved. For example, it was argued that the Scheme forced Scheme Creditors to give up rights under the Financial Services Compensa�on Scheme (the “FSCS”) and rights to no�fy complaints to the Financial Ombudsman Service (“FOS”). These points are considered in detail in paragraphs [27] to [51] of the Judgment.
+The court’s conclusion is that the purpose of Part 26 of the Companies Act is to enable companies to reach setlements which are binding on all creditors in a par�cular category. Scheme Creditors approved just such a setlement at the Court Mee�ng. Rights to access the FSCS and FOS are not arbitrarily being taken away. Rather, because Scheme Creditors have, by the requisite majority, agreed to setle their claims against LFSL, there are no longer any claims that can be no�ﬁed to FOS or paid out of the FSCS.
+More generally, the Judgment concludes that Scheme Creditors are the best judges of whether they should setle their claims or not. The claims they had against LFSL were not certain to succeed. It was ra�onal for Scheme Creditors to decide to setle those claims in return for a payment of cash. No�ng that the FCA supports the Scheme, the court concludes that there is nothing so wrong with the Scheme, or the way it was explained to Scheme Creditors, that should prevent the vote at the Court Mee�ng from being respected.
