@@ -1,0 +1,64 @@
+---
+court: "Crown Court"
+date: 2026-11-30
+number: "R -v- Kevin Pead"
+url: "https://www.judiciary.uk/judgments/r-v-kevin-pead/"
+source: "Courts and Tribunals Judiciary (judiciary.uk), Open Government Licence v3.0"
+title: "R -v- Kevin Pead"
+kind: "Sentencing remarks"
+pdf: "https://www.judiciary.uk/wp-content/uploads/2026/11/Kevin-Pead-sentence-final-version_.pdf"
+published: "2026-11-30"
+---
+
+# R -v- Kevin Pead
+
+Kevin Pead – sentence 1. You were convicted by the jury on 23rd October 2026 of the murder of Lisa Marie Hopkins at her premises at 22A Harcourt Road in Southampton which occurred on 29th December 2025. The premises were Lisa Marie Hopkins resides was supported accommodation where she had lived since 2024. 2. In April 2023 Lisa Marie Hopkins had sustained a serious head injury when she was hit by a van. Consequently, as a result of the serious brain injury she sustained, she was unable to live independently. At the start of her time at 22A Harcourt Road, Lisa Marie Hopkins was subject to round the clock 24 hour care. That ended in September 2025 and thereafter she received 12-hour care between 7:30pm and 7:30am. 3. Lisa Marie Hopkins and you had known each other for some time prior to the events of 29th December 2025. You had lived in shared accommodation before Lisa Maria Hopkins suffered her injury and there had been, according to you, a casual sexual relationship between you. 4. It appears that early in the morning on 29th December 2025, Lisa rang you mobile number. That was evidenced in the phone schedule. You and she arranged to meet later that morning. Before you met, you had been to a party where you had consumed crack cocaine. It is unclear if you also consumed alcohol at that stage. 5. Suffice it to say that just before 7am you and Lisa met up. CCTV footage of you and Lisa at the local Tesco’s store showed you purchasing a 2 litre bottle of cider and a bottle of wine. You then went with Lisa to her address. CCTV footage showed you and Lisa going to another shop just after 8am whereupon more alcohol was purchased in the form of strong Polish lager. The CCTV footage of you and Lisa walking to and from her address was unremarkable. You both appeared happy in each other’s company. 6. What happened in the following hour and half may never be fully revealed. By 9:34am you are seen falling out of the patio doors which
+
+
+Page |2
+led from the sitting room in Lisa’s premises. You were clearly under the influence of something. You were only wearing one shoe at that stage. It is suggested that there was blood on your hand at that stage. Having re-entered Lisa’s premises CCTV footage captured you leaving via the front door. Again, there was little by way of blood on you at that stage. 7. Within 20 minutes of returning to Lisa Maria Hopkins’ premises you are seen staggering around the garden trying to put your hoodie back on. Blood is visible on your hands and face. A further 15 minutes after returning inside, the CCTV footage captured you again, this time covered in Lisa Marie’s blood. You were staggering around and left the premises for the last time. 8. Clearly those 35 minutes in Lisa Marie’s premises were the time when you subjected her to a brutal and sustained assault. 9. When you left Lisa’s premises you walked down Bullar Road. Pedestrians and motorists saw you in a state of disarray, covered in blood and making little sense. Understandably, they were concerned for your welfare. Joanne Tinley was driving her car along Bullar Road when she saw you in the state you were in. She tired to help you and called 999. 10. By the time the police arrived you were lying in the road. The BWF showed the extent of Lisa’s blood on your clothing which was still wet. You claimed not to know what had happened. You were aggressive and abusive towards the officers and it was during that time you assaulted two of them. You pleaded guilty to two offences of assaulting emergency workers at the PTPH and those offences must also be sentenced today. 11. By the time the ambulance arrived you continued your aggressive conduct. You spat at the police and this required a spit hood to be placed on you. Your account of what had happened once you were restrained in the ambulance was nothing short of alarming but as close to the truth as this Court as it likely to get. You told the police officer about how you had hit Lisa time and time again. The language you used was awful. The CCTV footage bears witness to the aggressive description of your violent actions toward a female who was unable to defend herself.
+2|Page
+
+
+Page |3
+12. The extent of the assault you perpetrated on Lisa was later found on CCTV footage. Lisa was seen in a state of undress with her face covered in blood. She fell out of the patio doors and lay outside for some time before coming too and returning to her flat.
+13. When you were seen at the hospital, you remained aggressive. You admitted to the doctor that you were “steaming” and that when you drank people “get murdered”.
+14. Regrettably, the police were not aware of who the victim of your admissions was and by the time Lisa’s comatose body was found by the support staff as part of their welfare check at 7:30pm it was too late to save her.
+15. Lisa Marie Hopkins had a Glasgow Coma Scale of 3/15 by the time the emergency services attended her premises. She was unresponsive to treatment. She was found to have sustained a fracture to her skull and left eye socket, multiple lacerations to her face and widespread bruising to her body. She had sustained a subdural haemorrhage and despite all best efforts by the medical profession her injuries were unsurvivable.
+16. The post mortem revealed numerous facial injuries consistent with repeated blows to the face. The fracture to nose and other bones required severe force.
+17. It was clear from the state of the premises and the blood pattern analysis that Lisa had been attacked in her sitting room. As one example of the brutality of the attack upon her, the expert indicated that there were 1000 separate blood spatters on the underside of the dining room table. Blood staining on your trainers was consistent with kicking or stamping on Lisa.
+18. You gave no account of what had occurred in interview and throughout the course of your evidence you claimed that you had only a partial memory of the events which caused Lisa’s death. Whether that is a truthful assertion is difficult to assess. No medical evidence was called to demonstrate the reasons for your lack of memory. The alcohol in your system did not suggest you had consumed so much that you were unable to recall events.
+Lisa Marie Hopkins
+3|Page
+
+
+Page |4
+19. Lisa Marie Hopkins was 34 when she lost her life as a result of your attack upon her. She was the only daughter of Sharon Hopkins. Lisa was also a mother and her children have been deprived of her presence in their lives. The fact that Lisa Marie was Mrs Hopkins’ only daughter is a loss which will be felt very deeply. Mrs Hopkins speaks of Lisa as a kind and caring daughter, “a beautiful sole”. Her mother had returned to the UK to care for her daughter after the road traffic accident which had caused her to suffer the serious brain injury in 2022. The distress which a mother has to endure when having to bury their child is an incalculable pain which is unimaginable.
+20. As Lisa Marie’s cousin Rachel Donnarumma has stated, Sharon Hopkins will carry a life sentence with her by the loss of her daughter in such tragic circumstances.
+Kevin Pead 21. You are now 46 years old. You have 24 convictions in respect of 57 offences. Some of those offences are notably for offences of violence albeit on a much lesser scale than the offence I must now deal with you for. 22. I have had regard to the contents of the PSR. It is of some concern that you are seen by the author of the PSR as having a proclivity to assault or victimise females and you are someone assessed as untroubled by using violence to establish your ascendency in relationship. I note the history of this as set out in the PSR. 23. The PSR documents your long standing dependency on substance misuse. The consumption of alcohol and crack cocaine have been misused by you since you were in your 20’s and is prevalent in this case as well. It is difficult to assess the extent of your intoxication at the time you attacked Lisa Marie Hopkins. You refused to permit the police to secure a sample of your blood when you were at the hospital and so any determination of it can only be based on what you have said coupled with the state you presented in at the time the emergency services were called. 24. I note that there is a prior diagnosis of paranoid schizophrenia but that is not a factor which has been advanced as any part of your case and so 4|Page
+
+
+Page |5
+not a matter which can have a significant bearing upon reducing culpability here. 25. By omitting to identify Lisa Marie as the woman you had left so seriously injured, you demonstrated a total lack of remorse for your actions and, it seems to me, that is reinforced by what has been said at page 2 of the PSR. This may not be an aggravating factor per se, but it does go some way to demonstrate your attitude towards vulnerable woman. 26. I accept that this is a case more consistent with an intention to commit grievous bodily harm than an intention to kill. But that has to set against the fact that this was an unrepentant explosive reaction by you that resulted in the injuries which were ultimately unsurvivable. The PSR author has referred to this attack as brutal; that is an apt description of it. To that extent there have been a lack of premeditation but whatever sparked that violence, you left Lisa Marie in a condition which was unsurvivable. Sentence 27. The sentence for murder is fixed by law. This means there is only one sentence I can pass on you and that is a sentence of life imprisonment. 28. I must decide the minimum period that you must serve before you are first considered for release on licence. 29. Although your return to the premises on several occasions compounded the injuries Lisa Marie suffered, I am not satisfied that it falls within the category of case which can be classified as “sadistic”. 30. You were, on your own admission under the influence of alcohol at the time and there is evidence that you had consumed crack cocaine at an earlier event. 31. It seems to me that in considering the appropriate starting point in your case I must have regard to the fact that: (i) This was a sustained, unrepentant and brutal attack which
+occurred on at least two separate occasions; (ii) It was an attack upon a highly vulnerable woman who had little to
+no chance of defending herself. (iii) The attack was senseless and given your lack of explanation as
+to what happened, devoid of motive. 5|Page
+
+
+Page |6
+(iv) By way of example, the attack was so forceful it left the underside of the dining table with over 1000 separate blood spatters as seen by the expert. If that is not a good example of the force used, I do not know what is.
+(v) The condition you left Lis Marie Hopkins in was desperate, and it is inconceivable that you did not have some appreciation of that.
+(vi) At no stage did you tell the emergency services either in the ambulance and at the hospital that the person you had referred to as your victim was Lisa Maria Hopkins or where she was and so it was not through any effort on your part that Lisa Marie was eventually found; regrettably too late to save her.
+32. Having considered all the features in this case, including the aggravating and mitigating features, the minimum term in your case is 23 years. You have been remanded in custody for 334 days and so I fix the minimum term as 22 years and 31 days which is the period you will serve in custody before the Parole Board may first consider your possible release.
+33. In respect of the two counts of assault on an emergency worker there will be a sentence of 1 month concurrent on each count and concurrent to this sentence.
+34. At the conclusion of the minimum term, the Parole Board will then decide whether you can leave custody at that stage, and if so on what terms. If you are refused parole at that time you will remain in custody, subject to regular reviews by the Parole Board. If and when you are released you will be on licence for the rest of your life. If you break the terms of your licence you will be liable to return to custody.
+35. There will be a statutory surcharge which must be imposed in the appropriate amount.
+36. I order that a copy of the prosecution opening note, the prosecution and defence sentence notes, the PSR, the Liaison and Diversion Reports and my Sentence Remarks follow you to the prison for the consideration of the Parole Board in due course.
+6|Page
+
+
+HHJ Angela Morris The Recorder of Winchester 30th November 2026
+
+Page |7
+
+7|Page
