@@ -1,0 +1,11 @@
+{
+  "path": "united-kingdom/national/caselaw",
+  "name": "United Kingdom: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "gb/uk/caselaw",
+  "coverage": "3,652 judgments of UK courts published under the Open Government Licence (UK Supreme Court, Privy Council, judiciary.uk), one file and one commit each, dated the judgment day",
+  "record_note": "Court decisions, not laws. Find Case Law (The National Archives) is not included. The terms the judgments are reused under are in LICENSE."
+}

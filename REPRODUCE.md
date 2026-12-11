@@ -1,0 +1,1 @@
+Built by Lexifina's ukcaselaw scripts: fetch.py reads supremecourt.uk and jcpc.uk (sitemap, case pages, HTML judgment pages or the judgment PDF's text layer) and judiciary.uk (WordPress REST API, PDF text layer or page text); build.py writes one file and one commit per decision in judgment-date order and leaves out protected cases.
